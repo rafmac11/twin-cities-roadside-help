@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "Roadside Assistance Minneapolis"
+  title: Roadside Assistance Minneapolis
   structure:
     - type: space
       key: trellis
-      title: "Roadside Assistance Minneapolis"
+      title: Roadside Assistance Minneapolis
       path: guides
       default: true
       content:
